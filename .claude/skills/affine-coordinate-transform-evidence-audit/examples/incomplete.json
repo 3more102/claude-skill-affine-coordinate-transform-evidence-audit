@@ -1,0 +1,49 @@
+{
+  "matrix": [
+    [
+      "1.25",
+      "-0.5"
+    ],
+    [
+      "0.75",
+      "2"
+    ]
+  ],
+  "translation": [
+    "3",
+    "-1"
+  ],
+  "precision": 2,
+  "rounding": "half_even",
+  "points": [
+    {
+      "id": "origin",
+      "source": [
+        "0",
+        "0"
+      ],
+      "claimed": [
+        "3.00",
+        "-1.00"
+      ]
+    },
+    {
+      "id": "p",
+      "source": [
+        "2",
+        "4"
+      ]
+    },
+    {
+      "id": "negative",
+      "source": [
+        "-1",
+        "-2"
+      ],
+      "claimed": [
+        "2.75",
+        "-5.75"
+      ]
+    }
+  ]
+}

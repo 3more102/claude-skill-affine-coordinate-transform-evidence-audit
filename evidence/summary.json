@@ -1,0 +1,11 @@
+{
+  "cases": 240,
+  "counts": {
+    "FAIL": 160,
+    "PASS": 40,
+    "REVIEW": 40
+  },
+  "oracle": "Decimal exact arithmetic + Decimal quantize, full report including determinant and every coordinate",
+  "points": 1200,
+  "repeat_identical": 240
+}

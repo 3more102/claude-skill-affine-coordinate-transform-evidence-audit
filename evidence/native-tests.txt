@@ -1,0 +1,19 @@
+test_bad_schema (test_audit.AuditTests.test_bad_schema) ... ok
+test_change_after_open (test_audit.AuditTests.test_change_after_open) ... ok
+test_change_during_read (test_audit.AuditTests.test_change_during_read) ... ok
+test_examples (test_audit.AuditTests.test_examples) ... ok
+test_file_types (test_audit.AuditTests.test_file_types) ... ok
+test_invalid_raw (test_audit.AuditTests.test_invalid_raw) ... ok
+test_length_guard (test_audit.AuditTests.test_length_guard) ... ok
+test_missing_required (test_audit.AuditTests.test_missing_required) ... ok
+test_point_limit_and_complete_finding_counts (test_audit.AuditTests.test_point_limit_and_complete_finding_counts) ... ok
+test_replacement (test_audit.AuditTests.test_replacement) ... ok
+test_scale_cancellation_and_bounds (test_audit.AuditTests.test_scale_cancellation_and_bounds) ... ok
+test_seeded_oracle (test_audit.AuditTests.test_seeded_oracle) ... ok
+test_signed_rounding_lattice (test_audit.AuditTests.test_signed_rounding_lattice) ... ok
+test_singular_not_invalid (test_audit.AuditTests.test_singular_not_invalid) ... ok
+
+----------------------------------------------------------------------
+Ran 14 tests (elapsed time omitted)
+
+OK
